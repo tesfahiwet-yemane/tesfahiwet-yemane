@@ -8,7 +8,7 @@ I work at the intersection of geophysics, seismology and machine/deep learning.
 ### 🔬 Research interests
 - Geophysics
 - Seismology
-- Deep learning for seismology
+- Deep learning for geophysics and mainly for seismology
 - [e.g. seismic tomography, attenuation and ambient noise tomography, geothermal systems, clean energy, energy transition]
 - Foundation models for Seismology
 - Self-supervised learning
