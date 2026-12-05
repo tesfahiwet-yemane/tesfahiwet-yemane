@@ -14,7 +14,7 @@ I work at the intersection of geophysics, seismology and machine/deep learning.
 - Self-supervised learning
 - Representation learning
 - Transformers
-- Agents
+- Agentic AI
 - ViT
 - AT
 
